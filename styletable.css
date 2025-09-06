@@ -1,0 +1,30 @@
+.card {
+  padding: 20px;
+  border-radius: 1rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+  background-color: white;
+  width: 700px;
+}
+body{
+    background-color:aliceblue;
+
+}
+.wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 2rem;
+}
+.text-box{
+    padding: 150px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    border: 2px dashed #d0d9e0;
+}
